@@ -26,7 +26,7 @@ To create two specific classes — `Beans` and `Mango`. Then, create a **generic
 ---
 
 ## 💻 Program
-# 1. Create Class Beans
+
 class Beans:
 
     def type(self):
@@ -35,7 +35,7 @@ class Beans:
     def color(self):
         print("Green")
 
-# 2. Create Class Mango
+
 class Mango:
 
     def type(self):
@@ -44,18 +44,17 @@ class Mango:
     def color(self):
         print("Yellow")
 
-# 3. Define Generic Function func(obj)
 def func(obj):
 
     obj.type()
     obj.color()
 
-# 4. Create Objects
+
 beans = Beans()
 
 mango = Mango()
 
-# Pass them to func() and execute the program
+
 func(beans)
 
 func(mango)
